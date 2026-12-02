@@ -47,6 +47,7 @@ The meeting invitation was sent to the RCN and Supply Chain mailing lists. If yo
 
 ## Past Meeting Notes
 
+* [2026-12-01 Meeting notes](https://hackmd.io/izL1XktsSHaxwOGXojetgw)
 * [2026-10-27 Meeting notes](https://hackmd.io/6z7P12R3TqSwVZcCkdbJWA)
 * [2026-09-22 Kickoff meeting notes](https://hackmd.io/MXToBbMITs65v-icM0kmjg)
 
