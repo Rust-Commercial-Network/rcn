@@ -1,6 +1,6 @@
 # RCN Meetings
 
-RCN meetings may cover sensitive adoption, production, or ecosystem concerns. To support candid discussion, the RCN may use Chatham House Rule. The RCN will host public monthly meeting(s)\* on Google Meet to discuss topics related to production Rust users.
+The RCN will host public monthly meeting(s)\* on Google Meet to discuss topics related to production Rust users.
 
 \*The RCN will determine the cadence and number of meetings per year.
 
@@ -33,15 +33,9 @@ See the [RCN meeting calendar](https://bit.ly/4xngeHr) for upcoming meetings.
 * [2026-09-21 Rust Commercial Network Meeting](../meetings/2026-09-21.md)
 * [2026-10-26 Rust Commercial Network Meeting](../meetings/2026-10-26.md)
 
-## Chatham House Rule
+## Recording and Transcription
 
-[Chatham House Rule](https://www.chathamhouse.org/about-us/chatham-house-rule) means participants may share what was said, but may not identify who said it.
-
-When Chatham House Rule applies, participants may not record, transcribe, or use AI bots to capture the meeting.
-
-## Meeting Option
-
-If Chatham House Rule is not needed for a meeting, the RCN may allow recording or transcription with the group's agreement.
+The RCN may allow recording or transcription of a meeting with the group's agreement.
 
 ## Notetaker Role
 
