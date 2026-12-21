@@ -59,7 +59,7 @@ To propose an initiative, [file an application using the GitHub Issue template](
 
 ## Meetings and Communication
 
-The RCN hosts public monthly meeting(s)\* to discuss topics related to production Rust users. The meetings take place on Google Meet. The RCN may use Chatham House Rule when meetings cover sensitive topics.
+The RCN hosts public monthly meeting(s)\* to discuss topics related to production Rust users. The meetings take place on Google Meet.
 
 Public discussion happens in the RCN channel in the [Rust Project Zulip](https://rust-lang.zulipchat.com/). See [Meetings](./meetings.md) for meeting policy, note-taking, and communication details.
 
